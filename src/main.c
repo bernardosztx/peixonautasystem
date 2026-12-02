@@ -144,7 +144,9 @@ int main()
                                         break;
                             case 2: 
                                         break;
-                            case 3: listar_vendas(lista_vendas.primeiro);
+                            case 3: limpar_tela();
+                                listar_vendas(lista_vendas.primeiro);
+                                mostrar_mensagem("Pressione ENTER para continuar");
                                         break;
                             case 4: 
                                         break;
