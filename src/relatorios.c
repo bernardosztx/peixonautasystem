@@ -21,7 +21,11 @@ void mostrar_dados_cliente(cliente_t cliente, FILE *fp)
 
 void mostrar_dados_venda(venda_t venda, FILE *fp)
 {
-
+    fprintf(fp, "Identificação.......: %hhu\n", venda.id);
+    fprintf(fp, "Cliente.............: %hhu\n", venda.id_cliente);
+    fprintf(fp, "Produto.............: %hhu\n", venda.id_peixe);
+    fprintf(fp, "Quantidade..........: %.2f\n", venda.quantidade);
+    fprintf(fp, "Custo...............: %.2f\n\n", venda.custo);
 }
 
 // Relatórios

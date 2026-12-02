@@ -10,7 +10,7 @@ void inicializar_lista_vendas(controle_lista_vendas_t *vendas);
 // Criar o dado
 peixe_t criar_novo_peixe();
 cliente_t criar_novo_cliente();
-venda_t criar_nova_venda();
+venda_t criar_nova_venda(no_cliente_t *lista_cliente, no_peixe_t *lista_peixe);
 
 // Criar o nó
 no_peixe_t *criar_novo_no_peixe(peixe_t peixe);

@@ -28,7 +28,7 @@ int main()
     // Ler dados dos arquivos binários
     ler_dados_peixes(&lista_peixes);
     ler_dados_clientes(&lista_clientes);
-    // ler_dados_vendas(&lista_vendas);
+    ler_dados_vendas(&lista_vendas);
 
     do {
         limpar_tela();
@@ -140,10 +140,16 @@ int main()
                         opc_menu_vendas = menu_vendas();
 
                         switch (opc_menu_vendas) {
-                            case 1: break;
-                            case 2: break;
-                            case 3: break;
-                            case 4: break;
+                            case 1: inserir_no_lista_venda(&lista_vendas, criar_novo_no_venda(criar_nova_venda(lista_clientes.primeiro, lista_peixes.primeiro)));
+                                        break;
+                            case 2: 
+                                        break;
+                            case 3: listar_vendas(lista_vendas.primeiro);
+                                        break;
+                            case 4: 
+                                        break;
+                            case 5: 
+                                        break;    
                         }
 
                     } while (opc_menu_vendas != 0);
@@ -155,7 +161,7 @@ int main()
     // Salvar dados
     salvar_dados_peixes(lista_peixes.primeiro);
     salvar_dados_clientes(lista_clientes.primeiro);
-    //salvar_dados_vendas(lista_vendas.primeiro);
+    salvar_dados_vendas(lista_vendas.primeiro);
 
     return 0;
 }
